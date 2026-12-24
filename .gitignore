@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.mnist_cache/
+mnist.npz
+*.npz
+!artifacts/metrics.json
+artifacts/*.pkl
+artifacts/*.npz
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
